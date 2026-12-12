@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ad Soyad">
+    <title>Ad Soyad - Kişisel Sayfa</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        nav a {
+            display: inline-block;
+            padding: 10px;
+            border-bottom: 3px solid white;
+        }
+
+        nav a:hover {
+            border-bottom-color: rgb(61, 176, 214);
+        }
+    </style>
+</head>
+
+
+<body style="margin: 0px; background-color: #525252 !important; font-family: Arial, sans-serif; color: #808080; line-height: 1.4;">
+
+    <!-- HEADER, UST KISIM -->
+    <header style="background-color: #191919; color: white; text-align: right; padding: 20px; display: flex; justify-content: space-between; align-items: center;">
+        <h1 style="margin: 0px;">Ertuğrul KARAMAN</h1>
+        <nav>
+            <ul style="list-style: none; padding: 0px; margin: 0px;">
+                <li style="display: block; margin: 10px;"><a href="index.html"
+                        style="color: white; text-decoration: none;">Anasayfa</a></li>
+                <li style="display: block; margin: 10px;"><a href="#"
+                        style="color: white; text-decoration: none;">Projeler</a></li>
+                <li style="display: block; margin: 10px;"><a href="#"
+                        style="color: white; text-decoration: none;">Fotoğraflar</a></li>
+                <!-- DEGISTIR: kendi e-posta adresinizi yazin -->
+                <li style="display: block; margin: 10px;"><a href="mailto:ornek@mail.com"
+                        style="color: white; text-decoration: none;">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ANASAYFA, ORTA KISIM -->
+    <main style="width: 1140px; background-color: rgb(104, 104, 104); margin: 30px auto; padding: 30px; border: 1px solid #424242;">
+
+        <!-- SOL SUTUN: fotograf ve kisa bilgiler -->
+        <!-- DEGISTIR: profil.png yerine kendi fotografinizi koyun (ayni isimle) -->
+        <div style="float: left; width: 300px; padding: 20px; background-color: #585858; text-align: center;  ">
+            <img src="user.png" alt="Profil fotoğrafı"
+                style="width: 290px; border-radius: 4px; border: 3px solid #000000;">
+            <h2 style="color: #000000; font-size: 24px; margin: 14px 0px 0px 0px; color: white;">Ertuğrul Karaman</h2>
+            <p style="color: #000000; font-weight: bold; margin: 5px 0px 15px 0px; color: rgb(80, 193, 238);">Bilgisayar Programcılığı Öğrencisi</p>
+
+            <ul style="list-style: none; padding: 0px; text-align: left;">
+                <li style="padding: 6px 0px; border-bottom: 1px solid #dde1e5; color: white;"><b>Yaş:</b> 20</li>
+                <li style="padding: 6px 0px; border-bottom: 1px solid #dde1e5; color: white;"><b>Bölüm:</b> Bilgisayar Programcılığı</li>
+                <li style="padding: 6px 0px; border-bottom: 1px solid #dde1e5; color: white;"><b>E-posta:</b> Ertugrulkaraman10@gmail.com</li>
+            </ul>
+
+            <p style="font-style: normal; text-align: left; color: white;  "><b>Hakkımda:</b> Farklılıklara açık biriyim.</p>
+        </div>
+
+        <!-- SAG SUTUN: detayli bilgiler -->
+        <div style="margin-left: 360px;">
+
+            <section style="margin-bottom: 30px;">
+                <h2 style="color: white; font-size: 20px; border-left: 5px solid #39ccd1; background-color: #555555; padding: 6px 0px 6px 12px;">Hobilerim</h2>
+                <ul style="list-style-type: square; line-height: 1.8; padding-left: 40px; color: white;">
+                    <li>Video oyunları</li>
+                    <li>Müzik dinlemek</li>
+                    <li>Film dizi izlemek</li>
+                    <li>Fotoğraf çekmek</li>
+                </ul>
+            </section>
+
+            <section style="margin-bottom: 30px;">
+                <h2 style="color: white; font-size: 20px; border-left: 5px solid #39ccd1; background-color: #555555; padding: 6px 0px 6px 12px;">Fobilerim</h2>
+                <ul style="list-style-type: square; line-height: 1.8; padding-left: 40px; color: white;">
+                    <li><b>Karanlık</b></li>
+                </ul>
+            </section>
+
+            <section style="margin-bottom: 30px;">
+                <h2 style="color: white; font-size: 20px; border-left: 5px solid #39ccd1; background-color: #555555; padding: 6px 0px 6px 12px;">Sevdiğim Filmler</h2>
+                <ul style="list-style-type: square; line-height: 1.8; padding-left: 40px; color: white;">
+                    <li>Kingdom of heaven - Karayip korsanları - Fight club</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 style="color: white; font-size: 20px; border-left: 5px solid #39ccd1; background-color: #555555; padding: 6px 0px 6px 12px;">Sevdiğim Oyunlar
+                </h2>
+                <ul style="list-style-type: square; line-height: 1.8; padding-left: 40px; color: white;">
+                    <li>Elden ring </li>
+                    <li>Baldurs Gate3</li>
+                    <li>Dead cells </li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- float'lardan sonra main'in alti duzgun kapansin diye -->
+        <div style="clear: both;"></div>
+
+    </main>
+
+    <!-- FOOTER, ALT KISIM -->
+    <footer style="text-align: center; background-color: #191919; padding: 15px; color: white; clear: both;">
+        <p style="margin: 0px;">© 2026 Ertuğrul Karaman. Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+
+</html>
